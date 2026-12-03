@@ -90,16 +90,12 @@ Commands:
   help [command]                        display help for command
 
 Options for "lint" (the default command):
-  -c, --config <cspell.json>     Configuration file to use.  By default cspell
-                                 looks for cspell.json in the current directory.
-  --no-config-search             Disable automatic searching for additional
-                                 configuration files in parent directories. Only
-                                 the specified config file (if any) will be
-                                 used.
-  --stop-config-search-at <dir>  Specify a directory at which to stop searching
-                                 for configuration files when walking up from
-                                 the files being checked. Useful for limiting
-                                 config inheritance.
+  -c, --config <cspell.json>     Specify a configuration file to use. This
+                                 option can be used multiple times.
+  --no-config-search             Disable the search for configuration near each
+                                 file.
+  --stop-config-search-at <dir>  Prevent searching for configuration files past
+                                 <dir>. This option can be used multiple times.
   -v, --verbose                  Display more information about the files being
                                  checked. Add more than one -v for increased
                                  verbosity.
@@ -133,7 +129,7 @@ Options for "lint" (the default command):
   --fail-fast                    Exit after first file with an issue or error.
   --continue-on-error            Continue processing files even if there is a
                                  configuration error.
-  -r, --root <root folder>       Root directory, defaults to current directory.
+  -r, --root <root folder>       Root directory. (default: current directory)
   --no-relative                  Issues are displayed with absolute path instead
                                  of relative to the root.
   --show-context                 Show the surrounding text around an issue.
@@ -167,7 +163,8 @@ Options for "lint" (the default command):
   --disable-dictionary <name>    Disable a dictionary by name.
   --reporter <module|path>       Specify one or more reporters to use.
   --report <level>               Set how unknown words are reported (choices:
-                                 "all", "simple", "typos", "flagged")
+                                 "all", "simple", "typos", "flagged", default:
+                                 "all")
   --issue-template [template]    Use a custom issue template. See --help
                                  --issue-template for details.
 
@@ -233,16 +230,12 @@ Examples:
 Check spelling
 
 Options:
-  -c, --config <cspell.json>     Configuration file to use.  By default cspell
-                                 looks for cspell.json in the current directory.
-  --no-config-search             Disable automatic searching for additional
-                                 configuration files in parent directories. Only
-                                 the specified config file (if any) will be
-                                 used.
-  --stop-config-search-at <dir>  Specify a directory at which to stop searching
-                                 for configuration files when walking up from
-                                 the files being checked. Useful for limiting
-                                 config inheritance.
+  -c, --config <cspell.json>     Specify a configuration file to use. This
+                                 option can be used multiple times.
+  --no-config-search             Disable the search for configuration near each
+                                 file.
+  --stop-config-search-at <dir>  Prevent searching for configuration files past
+                                 <dir>. This option can be used multiple times.
   -v, --verbose                  Display more information about the files being
                                  checked. Add more than one -v for increased
                                  verbosity.
@@ -276,7 +269,7 @@ Options:
   --fail-fast                    Exit after first file with an issue or error.
   --continue-on-error            Continue processing files even if there is a
                                  configuration error.
-  -r, --root <root folder>       Root directory, defaults to current directory.
+  -r, --root <root folder>       Root directory. (default: current directory)
   --no-relative                  Issues are displayed with absolute path instead
                                  of relative to the root.
   --show-context                 Show the surrounding text around an issue.
@@ -310,7 +303,8 @@ Options:
   --disable-dictionary <name>    Disable a dictionary by name.
   --reporter <module|path>       Specify one or more reporters to use.
   --report <level>               Set how unknown words are reported (choices:
-                                 "all", "simple", "typos", "flagged")
+                                 "all", "simple", "typos", "flagged", default:
+                                 "all")
   --issue-template [template]    Use a custom issue template. See --help
                                  --issue-template for details.
   -h, --help                     display help for command
@@ -357,8 +351,8 @@ Usage: cspell trace [options] [words...]
 Trace words -- Search for words in the configuration and dictionaries.
 
 Options:
-  -c, --config <cspell.json>  Configuration file to use.  By default cspell
-                              looks for cspell.json in the current directory.
+  -c, --config <cspell.json>  Specify a configuration file to use. This option
+                              can be used multiple times.
   --locale <locale>           Set language locales. i.e. "en,fr" for English and
                               French, or "en-GB" for British English.
   --language-id <language>    Use programming language. i.e. "php" or "scala".
@@ -398,8 +392,8 @@ Usage: cspell check [options] <files...>
 Spell check file(s) and display the result. The full file is displayed in color.
 
 Options:
-  -c, --config <cspell.json>  Configuration file to use.  By default cspell
-                              looks for cspell.json in the current directory.
+  -c, --config <cspell.json>  Specify a configuration file to use. This option
+                              can be used multiple times.
   --validate-directives       Validate in-document CSpell directives.
   --no-validate-directives    Do not validate in-document CSpell directives.
   --no-color                  Turn off color.
@@ -425,9 +419,8 @@ Usage: cspell suggestions|sug [options] [words...]
 Spelling Suggestions for words.
 
 Options:
-  -c, --config <cspell.json>            Configuration file to use.  By default
-                                        cspell looks for cspell.json in the
-                                        current directory.
+  -c, --config <cspell.json>            Specify a configuration file to use.
+                                        This option can be used multiple times.
   --locale <locale>                     Set language locales. i.e. "en,fr" for
                                         English and French, or "en-GB" for
                                         British English.
