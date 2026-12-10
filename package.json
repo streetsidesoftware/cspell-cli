@@ -47,7 +47,7 @@
     "node": ">=22.18.0"
   },
   "dependencies": {
-    "cspell": "^10.6.0"
+    "cspell": "^10.7.0"
   },
   "devDependencies": {
     "inject-markdown": "^6.3.0",
