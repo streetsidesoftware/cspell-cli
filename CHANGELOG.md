@@ -2,6 +2,13 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+## [10.7.0](https://github.com/streetsidesoftware/cspell-cli/compare/v10.6.0...v10.7.0) (2026-12-10)
+
+
+### Features
+
+* Update CSpell version (10.7.0) ([#871](https://github.com/streetsidesoftware/cspell-cli/issues/871)) ([cf6819a](https://github.com/streetsidesoftware/cspell-cli/commit/cf6819a45173e183d932abbb0caf3c2061807030))
+
 ## [10.6.0](https://github.com/streetsidesoftware/cspell-cli/compare/v10.5.0...v10.6.0) (2026-12-10)
 
 
