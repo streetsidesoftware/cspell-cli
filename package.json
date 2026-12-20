@@ -50,7 +50,7 @@
     "cspell": "^10.7.0"
   },
   "devDependencies": {
-    "inject-markdown": "^6.3.0",
-    "prettier": "^3.10.2"
+    "inject-markdown": "^6.4.0",
+    "prettier": "^3.10.3"
   }
 }
